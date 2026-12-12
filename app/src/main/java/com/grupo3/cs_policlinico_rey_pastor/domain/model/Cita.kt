@@ -1,0 +1,33 @@
+package com.grupo3.cs_policlinico_rey_pastor.domain.model
+
+data class Cita(
+    val id: String,
+    val pacienteId: String,
+    val pacienteNombre: String,
+    val pacienteEdad: Int,
+    val medicoId: String,
+    val medicoNombre: String,
+    val especialidadId: String,
+    val especialidadNombre: String,
+    val fecha: String,
+    val hora: String,
+    val fechaHoraIso: String,
+    val modalidad: String,
+    val duracionMinutos: Int,
+    val precioReferencial: Double,
+    val motivoConsulta: String,
+    val estado: String,
+    val reprogramaciones: Int,
+    val consultorio: String?,
+    val enlaceTeleconsulta: String?,
+    val minutosParaInicio: Int,
+    val terminada: Boolean,
+    val diasRestantes: Int,
+    val puedeModificar: Boolean,
+    val puedeUnirse: Boolean,
+    val puedeAtender: Boolean,
+    val puedeMarcarNoAsistio: Boolean,
+    val indicacionesPrevias: String,
+    val indicaciones: String,
+    val diagnosticos: List<Diagnostico>
+)
