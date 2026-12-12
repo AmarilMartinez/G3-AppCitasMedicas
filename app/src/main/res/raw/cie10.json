@@ -1,0 +1,206 @@
+[
+  {
+    "codigo": "A09",
+    "descripcion": "Diarrea y gastroenteritis de presunto origen infeccioso"
+  },
+  {
+    "codigo": "B34.9",
+    "descripcion": "Infección viral, no especificada"
+  },
+  {
+    "codigo": "D50.9",
+    "descripcion": "Anemia por deficiencia de hierro, sin otra especificación"
+  },
+  {
+    "codigo": "E03.9",
+    "descripcion": "Hipotiroidismo, no especificado"
+  },
+  {
+    "codigo": "E11.9",
+    "descripcion": "Diabetes mellitus tipo 2 sin complicaciones"
+  },
+  {
+    "codigo": "E66.9",
+    "descripcion": "Obesidad, no especificada"
+  },
+  {
+    "codigo": "E78.0",
+    "descripcion": "Hipercolesterolemia pura"
+  },
+  {
+    "codigo": "E78.5",
+    "descripcion": "Hiperlipidemia, no especificada"
+  },
+  {
+    "codigo": "F32.9",
+    "descripcion": "Episodio depresivo, no especificado"
+  },
+  {
+    "codigo": "F41.1",
+    "descripcion": "Trastorno de ansiedad generalizada"
+  },
+  {
+    "codigo": "G43.9",
+    "descripcion": "Migraña, no especificada"
+  },
+  {
+    "codigo": "G44.2",
+    "descripcion": "Cefalea debida a tensión"
+  },
+  {
+    "codigo": "G47.0",
+    "descripcion": "Trastornos del inicio y del mantenimiento del sueño (insomnio)"
+  },
+  {
+    "codigo": "H10.9",
+    "descripcion": "Conjuntivitis, no especificada"
+  },
+  {
+    "codigo": "H66.9",
+    "descripcion": "Otitis media, no especificada"
+  },
+  {
+    "codigo": "I10",
+    "descripcion": "Hipertensión esencial (primaria)"
+  },
+  {
+    "codigo": "I20.9",
+    "descripcion": "Angina de pecho, no especificada"
+  },
+  {
+    "codigo": "I25.1",
+    "descripcion": "Enfermedad aterosclerótica del corazón"
+  },
+  {
+    "codigo": "I48",
+    "descripcion": "Fibrilación y aleteo auricular"
+  },
+  {
+    "codigo": "I49.9",
+    "descripcion": "Arritmia cardíaca, no especificada"
+  },
+  {
+    "codigo": "I50.9",
+    "descripcion": "Insuficiencia cardíaca, no especificada"
+  },
+  {
+    "codigo": "I83.9",
+    "descripcion": "Venas varicosas de los miembros inferiores sin úlcera ni inflamación"
+  },
+  {
+    "codigo": "J00",
+    "descripcion": "Rinofaringitis aguda (resfriado común)"
+  },
+  {
+    "codigo": "J02.9",
+    "descripcion": "Faringitis aguda, no especificada"
+  },
+  {
+    "codigo": "J03.9",
+    "descripcion": "Amigdalitis aguda, no especificada"
+  },
+  {
+    "codigo": "J06.9",
+    "descripcion": "Infección aguda de las vías respiratorias superiores, no especificada"
+  },
+  {
+    "codigo": "J20.9",
+    "descripcion": "Bronquitis aguda, no especificada"
+  },
+  {
+    "codigo": "J30.4",
+    "descripcion": "Rinitis alérgica, no especificada"
+  },
+  {
+    "codigo": "J45.9",
+    "descripcion": "Asma, no especificada"
+  },
+  {
+    "codigo": "K21.9",
+    "descripcion": "Enfermedad del reflujo gastroesofágico sin esofagitis"
+  },
+  {
+    "codigo": "K29.7",
+    "descripcion": "Gastritis, no especificada"
+  },
+  {
+    "codigo": "K30",
+    "descripcion": "Dispepsia"
+  },
+  {
+    "codigo": "K59.0",
+    "descripcion": "Constipación"
+  },
+  {
+    "codigo": "L20.9",
+    "descripcion": "Dermatitis atópica, no especificada"
+  },
+  {
+    "codigo": "L30.9",
+    "descripcion": "Dermatitis, no especificada"
+  },
+  {
+    "codigo": "M25.5",
+    "descripcion": "Dolor en articulación"
+  },
+  {
+    "codigo": "M54.2",
+    "descripcion": "Cervicalgia"
+  },
+  {
+    "codigo": "M54.5",
+    "descripcion": "Lumbago no especificado"
+  },
+  {
+    "codigo": "M79.1",
+    "descripcion": "Mialgia"
+  },
+  {
+    "codigo": "N30.0",
+    "descripcion": "Cistitis aguda"
+  },
+  {
+    "codigo": "N39.0",
+    "descripcion": "Infección de vías urinarias, sitio no especificado"
+  },
+  {
+    "codigo": "R05",
+    "descripcion": "Tos"
+  },
+  {
+    "codigo": "R07.4",
+    "descripcion": "Dolor en el pecho, no especificado"
+  },
+  {
+    "codigo": "R10.4",
+    "descripcion": "Otros dolores abdominales y los no especificados"
+  },
+  {
+    "codigo": "R42",
+    "descripcion": "Mareo y desvanecimiento"
+  },
+  {
+    "codigo": "R50.9",
+    "descripcion": "Fiebre, no especificada"
+  },
+  {
+    "codigo": "R51",
+    "descripcion": "Cefalea"
+  },
+  {
+    "codigo": "R55",
+    "descripcion": "Síncope y colapso"
+  },
+  {
+    "codigo": "Z00.0",
+    "descripcion": "Examen médico general"
+  },
+  {
+    "codigo": "Z00.1",
+    "descripcion": "Control de salud de rutina del niño"
+  },
+  {
+    "codigo": "Z23",
+    "descripcion": "Necesidad de inmunización contra enfermedad bacteriana única"
+  }
+]
