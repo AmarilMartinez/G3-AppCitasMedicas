@@ -1,0 +1,90 @@
+CITASMART - POLICLINICO REY PASTOR
+Tablas, campos y endpoints
+
+Base de datos: Amazon DynamoDB (us-east-1)
+API: API Gateway HTTP API cs-api
+URL base: https://7o2n94ndm0.execute-api.us-east-1.amazonaws.com/
+
+
+TABLAS Y CAMPOS
+---------------
+
+cs_usuarios
+  PK: usuario_id
+  usuario_id, rol, correo, celular, password_hash, nombre_mostrar,
+  fecha_registro, codigo_recuperacion, expiracion_codigo
+
+cs_pacientes
+  PK: paciente_id
+  paciente_id, nombres, apellidos, fecha_nacimiento, celular, correo,
+  consentimiento_datos, historia_clinica_nro
+
+cs_medicos
+  PK: medico_id
+  medico_id, dni, cmp, nombres_completos, especialidad_id,
+  especialidad_nombre, celular, correo, modalidades,
+  dias_atencion_resumen, foto_url
+
+cs_especialidades
+  PK: especialidad_id
+  especialidad_id, nombre, precio_referencial, modalidades,
+  consultorio_default, indicaciones_previas
+
+cs_horarios_medico
+  PK: medico_id  SK: horario_id (TURNO#<dia>#<hora>, BLOQUEO#<fecha>, CUPO#<fecha>T<hora>)
+  medico_id, horario_id, tipo_registro, dia_semana, hora_inicio, hora_fin,
+  duracion_minutos, modalidad, consultorio, fecha_bloqueada, motivo_bloqueo,
+  citas_afectadas, fecha_creacion, cita_id
+
+cs_citas
+  PK: cita_id
+  GSI_PacienteCitas: paciente_id + fecha_hora_iso
+  GSI_MedicoAgenda: medico_id + fecha_hora_iso
+  cita_id, paciente_id, paciente_nombre, paciente_edad, medico_id,
+  medico_nombre, especialidad_id, especialidad_nombre, fecha, hora,
+  fecha_hora_iso, modalidad, duracion_minutos, consultorio,
+  enlace_teleconsulta, precio_referencial, motivo_consulta, estado,
+  fecha_creacion, reprogramaciones, cancelado_por
+
+cs_atenciones
+  PK: cita_id
+  GSI_HistorialPaciente: paciente_id + fecha_atencion_iso
+  cita_id, paciente_id, medico_id, medico_nombre, especialidad_nombre,
+  fecha_atencion_iso, triaje, diagnosticos_cie10, observaciones_consulta,
+  indicaciones_receta
+
+cs_notificaciones
+  PK: usuario_id  SK: notificacion_id
+  usuario_id, notificacion_id, tipo, titulo, mensaje, cita_id,
+  enlace_accion, leido, fecha_creacion_iso
+
+cs_contadores
+  PK: contador_id
+  contador_id, valor
+
+
+ENDPOINTS
+---------
+
+Lambda             Metodo  Ruta
+cs-auth            POST    /auth/registro
+cs-auth            POST    /auth/login
+cs-auth            POST    /auth/recuperar
+cs-perfil          GET     /perfil
+cs-perfil          PUT     /perfil
+cs-notificaciones  GET     /notificaciones
+cs-notificaciones  PUT     /notificaciones
+cs-catalogo        GET     /especialidades
+cs-catalogo        GET     /medicos
+cs-disponibilidad  GET     /medicos/{id}/disponibilidad
+cs-citas           POST    /citas
+cs-citas           GET     /citas
+cs-citas           PUT     /citas/{id}
+cs-agenda          GET     /agenda
+cs-agenda          GET     /pacientes/{id}/ficha
+cs-atencion        POST    /citas/{id}/atencion
+cs-horarios        GET     /horarios
+cs-horarios        POST    /horarios
+cs-horarios        DELETE  /horarios/{id}
+
+cs-authorizer valida el token de todas las rutas excepto /auth/*.
